@@ -123,6 +123,7 @@ We ship a few examples of multitasking apps, please check them out here:
  * [`worldui`](https://github.com/shorepine/tulipcc/blob/main/tulip/shared/py/worldui.py)
  * [`drums`](https://github.com/shorepine/tulipcc/blob/main/tulip/shared/py/drums.py)
  * [`voices`](https://github.com/shorepine/tulipcc/blob/main/tulip/shared/py/voices.py)
+ * [`ctxview`](https://github.com/shorepine/tulipcc/blob/main/tulip/fs/tulip/ex/ctxview.py) -- shows what a desktop mapping bridge has your control surfaces set to, from JSON sent over UDP
 
 On your Tulip, you can find these in editable form as `my_X`, for example, `/sys/ex/my_drums.py`. This lets you edit the drum machine. The original one is read-only and always baked into Tulip, so it can't be harmed. 
 
